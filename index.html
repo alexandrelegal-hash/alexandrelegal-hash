@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alexandre Le Gal, animation, montage et musique</title>
+    <meta name="description" content="Portfolio d’Alexandre Le Gal : films d’animation, prise de vue réelle et montage, dessins, musique et textes.">
+    <link rel="icon" href="icone.png">
+    <!-- La police du site : Jost -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav aria-label="Rubriques">
+        <a href="#animations">Animation</a>
+        <a href="#films">Prise de vue réelle</a>
+        <a href="#dessins">Dessins</a>
+        <a href="#musique">Musique</a>
+        <a href="#textes">Textes</a>
+        <a class="contact" href="#contact">Contact</a>
+    </nav>
+
+    <!-- Premier écran : la présentation à gauche, la bande démo à droite -->
+    <header>
+        <div class="presentation">
+            <img src="bebe_dessine.gif" width="420" height="448" alt="Dessin animé d’un bébé qui dessine sur une feuille">
+            <h1>Alexandre Le Gal</h1>
+            <p class="metier">Animation, montage et musique</p>
+            <ul>
+                <li>DN MADe Cinéma d’animation <span>Institut Sainte-Geneviève, Paris 6e</span></li>
+                <li>Cursus contrebasse <span>Conservatoire Erik Satie, Paris 7e</span></li>
+                <li>Cursus guitare <span>Conservatoire Jean-Philippe Rameau, Paris 6e</span></li>
+            </ul>
+            <button class="adresse" type="button">alexandre.legal@<wbr><b>sainte-genevieve-paris6.org</b> <span aria-live="polite">Cliquer pour copier l’adresse</span></button>
+            <!-- Pour changer le CV : remplace le fichier cv_alexandre_le_gal.pdf en gardant le même nom -->
+            <a class="cv" href="cv_alexandre_le_gal.pdf" target="_blank">Voir le CV <span>PDF, 1 page</span></a>
+        </div>
+            <div class="demo">            <figure style="--r: 16 / 9; --x: 50%">
+                <video controls preload="none" poster="couverture_demoreel.jpg">
+                    <source src="demoreel.mp4" type="video/mp4">
+                </video>
+                <figcaption>Bande démo <span>1:07</span></figcaption>
+            </figure>
+            <!-- Les stages -->
+            <ul class="stages">
+                <li>Stage d’animateur, studio AAA Production <span>Essais d’animation pour un projet du studio, 2026, 7 semaines</span></li>
+                <li>Stage de rédaction, revue Écran Noir <span>Critiques et entretiens, 2026, 7 semaines</span></li>
+            </ul>
+            </div>
+    </header>
+
+    <!-- Les extraits : une bande de pellicule, animée au passage de la souris -->
+    <div class="extraits">
+            <video src="extrait_1.mp4" poster="extrait_1.jpg" preload="none" muted loop playsinline aria-label="Un arbre prend feu sous la pluie"></video>
+            <video src="extrait_2.mp4" poster="extrait_2.jpg" preload="none" muted loop playsinline aria-label="Formes blanches sur fond noir"></video>
+            <video src="extrait_3.mp4" poster="extrait_3.jpg" preload="none" muted loop playsinline aria-label="Du blé au pain"></video>
+            <video src="extrait_4.mp4" poster="extrait_4.jpg" preload="none" muted loop playsinline aria-label="Un personnage réfléchit"></video>
+            <video src="extrait_5.mp4" poster="extrait_5.jpg" preload="none" muted loop playsinline aria-label="Cycle de course"></video>
+            <video src="extrait_6.mp4" poster="extrait_6.jpg" preload="none" muted loop playsinline aria-label="Un enfant boit dans un bol"></video>
+            <video src="extrait_7.mp4" poster="extrait_7.jpg" preload="none" muted loop playsinline aria-label="Une grenouille plonge"></video>
+            <video src="extrait_8.mp4" poster="extrait_8.jpg" preload="none" muted loop playsinline aria-label="Trois hommes devant un cinéma"></video>
+            <video src="extrait_9.mp4" poster="extrait_9.jpg" preload="none" muted loop playsinline aria-label="Paysages en papier découpé"></video>
+            <video src="extrait_10.mp4" poster="extrait_10.jpg" preload="none" muted loop playsinline aria-label="Marionnette en stop motion"></video>
+            <video src="extrait_11.mp4" poster="extrait_11.jpg" preload="none" muted loop playsinline aria-label="Tasse et décor de café miniature"></video>
+    </div>
+
+    <main>
+
+    <!-- Dans chaque rang, --r est la proportion de l’image (largeur / hauteur) : c’est elle qui règle la place qu’elle prend -->
+    <section id="animations">
+        <h2>Films d’animation</h2>
+        <div class="rang">
+            <figure style="--r: 1.15; --x: 50%">
+                <video controls preload="none" poster="couverture_gluten.jpg">
+                    <source src="le_gluten_cest_sympa.mp4" type="video/mp4">
+                </video>
+                <figcaption>Le gluten c’est sympa <span>Réalisé par Alexandre Le Gal, 2025, 2:05</span></figcaption>
+            </figure>
+            <figure style="--r: 1.78; --x: 50%">
+                <video controls preload="none" poster="couverture_andre_martin.jpg">
+                    <source src="andre_martin_chapitre_2.mp4" type="video/mp4">
+                </video>
+                <figcaption>André Martin, chapitre 2 : Des journées pour le cinéma <span>Réalisé par Alexandre Le Gal et Corentin Chieux, 2026, 1:57</span>
+                    <a href="https://www.youtube.com/watch?v=WmPUXaKJZ0o" target="_blank" rel="noopener" title="S’ouvre sur YouTube, dans un nouvel onglet">Voir la série entière sur YouTube ↗︎</a></figcaption>
+            </figure>
+        </div>
+        <div class="rang">
+            <figure style="--r: 1.86; --x: 50%">
+                <video controls preload="none" poster="couverture_escapade.jpg">
+                    <source src="escapade.mp4" type="video/mp4">
+                </video>
+                <figcaption>Escapade <span>Réalisé par Alexandre Le Gal et Julie Pontillo, 2025, 0:56</span></figcaption>
+            </figure>
+            <figure style="--r: 1.33; --x: 50%">
+                <video controls preload="none" poster="couverture_wingless.jpg">
+                    <source src="wingless.mp4" type="video/mp4">
+                </video>
+                <figcaption>Wingless <span>Réalisé par Alexandre Le Gal, Stella Bagoutskaya, Mathis Latrin, Camila Martinez Luján et Chloé Plongeon, 2026, 0:59</span></figcaption>
+            </figure>
+        </div>
+        <div class="rang">
+            <figure style="--r: 1.78; --x: 50%">
+                <video controls preload="none" poster="couverture_version_longue.jpg">
+                    <source src="version_longue.mp4" type="video/mp4">
+                </video>
+                <figcaption>Sans titre <span>Réalisé par Alexandre Le Gal et William Temat, 2024, 0:50</span></figcaption>
+            </figure>
+            <figure style="--r: 1.2; --x: 85%">
+                <video controls preload="none" poster="couverture_cellulo.jpg">
+                    <source src="cellulo.mp4" type="video/mp4">
+                </video>
+                <figcaption>Cellulose en métamorphose, chapitre 2 : C’est quoi le cellulo ? <span>Réalisé par Alexandre Le Gal et Bodley Marseille, en partenariat avec la Cinémathèque française, 2025, 1:17</span>
+                    <a href="https://www.youtube.com/playlist?list=PLpZggd2jR468IWc_mVlfw2l3yve4WHOw8" target="_blank" rel="noopener" title="S’ouvre sur YouTube, dans un nouvel onglet">Voir la série entière sur YouTube ↗︎</a></figcaption>
+            </figure>
+            <figure style="--r: 1.6; --x: 50%">
+                <video controls preload="none" poster="couverture_tutoriel.jpg">
+                    <source src="Tutoriel.mp4" type="video/mp4">
+                </video>
+                <figcaption>Je comprends pas, c’est tout flou <span>Réalisé par Alexandre Le Gal et Adam Torrès, 2025, 1:58</span></figcaption>
+            </figure>
+        </div>
+        <p class="note">Films d’animation © Institut Sainte-Geneviève, 2024–2026. Tous droits réservés. Reproduction et diffusion interdites sans autorisation.</p>
+    </section>
+
+    <section id="films">
+        <h2>Films en prise de vue réelle et montage</h2>
+        <div class="rang">
+            <figure style="--r: 1.78; --x: 50%">
+                <video controls preload="none" poster="couverture_itw.jpg">
+                    <source src="itw_claude_barras.mp4" type="video/mp4">
+                </video>
+                <figcaption>Interview de Claude Barras <span>Réalisateur de Ma vie de Courgette, nommé aux Oscars et récompensé par deux César et le Cristal du long métrage à Annecy. 2025, 4:40</span></figcaption>
+            </figure>
+            <figure style="--r: 1.3; --x: 50%">
+                <video controls preload="none" poster="couverture_nantes.jpg">
+                    <source src="skatenantes.mp4" type="video/mp4">
+                </video>
+                <figcaption>Voyage à Nantes <span>Un groupe de skateurs traverse la ville, d’un spot à l’autre. 2024, 3:44</span></figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section id="dessins">
+        <h2>Croquis et études</h2>
+        <div class="rang dessins">
+            <a href="dessins_2.jpg" style="--r: 1.448"><img src="dessins_2.jpg" loading="lazy" alt="Croquis d’intérieurs et de rues"></a>
+            <a href="dessins_3.jpg" style="--r: 1.344"><img src="dessins_3.jpg" loading="lazy" alt="Librairie, architecture et marché"></a>
+        </div>
+        <div class="rang dessins">
+            <a href="dessins_4.jpg" style="--r: 1.812"><img src="dessins_4.jpg" loading="lazy" alt="Intérieur d’église et études d’objets"></a>
+            <a href="dessins_5.jpg" style="--r: 1.398"><img src="dessins_5.jpg" loading="lazy" alt="Études de modèle vivant"></a>
+            <a href="dessins_6.jpg" style="--r: 1.449"><img src="dessins_6.jpg" loading="lazy" alt="Portraits et croquis de personnes"></a>
+        </div>
+    </section>
+
+    <section id="recherches">
+        <h2>Recherches graphiques des projets</h2>
+        <div class="rang dessins">
+            <a href="dessins_8.jpg" style="--r: 1.657"><img src="dessins_8.jpg" loading="lazy" alt="Recherches de décor et maquette"></a>
+            <a href="dessins_9.jpg" style="--r: 1.539"><img src="dessins_9.jpg" loading="lazy" alt="Personnages et guitares en papier découpé"></a>
+        </div>
+        <div class="rang dessins">
+            <a href="dessins_7.jpg" style="--r: 1.748"><img src="dessins_7.jpg" loading="lazy" alt="Stop motion sur plateau et recherches"></a>
+            <a href="dessins_11.jpg" style="--r: 1.656"><img src="dessins_11.jpg" loading="lazy" alt="Storyboard et recherches de personnage"></a>
+        </div>
+        <div class="rang dessins">
+            <a href="dessins_13.jpg" style="--r: 1.716"><img src="dessins_13.jpg" loading="lazy" alt="Carnet de croquis : arbres, ruches et plantes"></a>
+            <a href="dessins_10.jpg" style="--r: 1.449"><img src="dessins_10.jpg" loading="lazy" alt="Croquis : blé, moulin, eau et pétrissage"></a>
+        </div>
+    </section>
+
+    <section id="musique">
+        <h2>Musique</h2>
+        <div class="rang">
+            <figure style="--r: 1.78; --x: 50%">
+                <video controls preload="none" poster="couverture_yannislavaly.jpg">
+                    <source src="yannislavaly_captation1.mp4" type="video/mp4">
+                </video>
+                <figcaption>St. Thomas <span>De Sonny Rollins, concert de 2026, 2:48</span></figcaption>
+            </figure>
+            <figure style="--r: 1.4; --x: 20%">
+                <video controls preload="none" poster="couverture_autumnleaves.jpg">
+                    <source src="autumnleaves.mp4" type="video/mp4">
+                </video>
+                <figcaption>Autumn Leaves <span>Même concert que St. Thomas, 2026, 4:31</span></figcaption>
+            </figure>
+            <figure style="--r: 1.78; --x: 50%">
+                <video controls preload="none" poster="couverture_sundogs.jpg">
+                    <source src="sundogs.mp4" type="video/mp4">
+                </video>
+                <figcaption>Sun Dogs <span>De Karl Jannuska, concert de 2026, 6:32</span></figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section id="textes">
+        <h2>Articles pour la revue en ligne Écran Noir</h2>
+        <div class="rang">
+            <a class="article" href="https://www.ecrannoir.fr/2026/07/13/annecy-2026-la-violoniste-une-ode-a-la-musique-en-temps-de-guerre/" target="_blank" rel="noopener noreferrer" style="--r: 1.78; --x: 50%">
+                <img src="texte_violoniste.jpg" loading="lazy" alt="">
+                <strong>La Violoniste</strong>
+                Une ode à la musique en temps de guerre
+                <span>Critique et entretien avec Raul Garcia, coréalisateur. Cristal du long métrage, Annecy 2026.</span>
+            </a>
+            <a class="article" href="https://www.ecrannoir.fr/2026/07/10/annecy-2026-rencontre-avec-olivier-clert-pour-lucy-lost/" target="_blank" rel="noopener noreferrer" style="--r: 1.25; --x: 85%">
+                <img src="texte_lucylost.jpg" loading="lazy" alt="">
+                <strong>Lucy Lost</strong>
+                Rencontre avec Olivier Clert
+                <span>Entretien avec le réalisateur, suivi d’une courte biographie. Juillet 2026.</span>
+            </a>
+        </div>
+        <div class="rang">
+            <a class="article" href="https://www.ecrannoir.fr/2026/07/30/annecy-2026-58th-revisite-la-memoire-dune-tragedie-aux-philippines-entre-animation-et-images-darchive/" target="_blank" rel="noopener noreferrer" style="--r: 1.3; --x: 40%">
+                <img src="texte_58th.jpg" loading="lazy" alt="">
+                <strong>58th</strong>
+                La mémoire d’une tragédie aux Philippines
+                <span>Critique du film de Carl Joseph E. Papa. Juillet 2026.</span>
+            </a>
+            <a class="article" href="https://www.ecrannoir.fr/2026/08/08/annecy-2026-nobody-de-yu-shui-satire-de-lheroisme/" target="_blank" rel="noopener noreferrer" style="--r: 1.78; --x: 50%">
+                <img src="texte_nobody.jpg" loading="lazy" alt="">
+                <strong>Nobody</strong>
+                Satire de l’héroïsme
+                <span>Critique du film de Yu Shui. Août 2026.</span>
+            </a>
+            <a class="article" href="https://www.ecrannoir.fr/2026/09/28/le-chant-des-oliviers-zejtune-realise-par-alex-camilleri/" target="_blank" rel="noopener noreferrer" style="--r: 1.5; --x: 50%">
+                <img src="texte_oliviers.jpg" loading="lazy" alt="">
+                <strong>Le Chant des oliviers</strong>
+                Les racines de Malte
+                <span>Critique du film d’Alex Camilleri. Septembre 2026.</span>
+            </a>
+        </div>
+    </section>
+
+    <section id="memoires">
+        <h2>Mémoires</h2>
+        <div class="memoires">
+            <article>
+                <a href="memoire_animation_internet.pdf" target="_blank">
+                    <img src="memoire_internet.jpg" loading="lazy" alt="">
+                    <strong>Dans quelle mesure Internet <b>a-t-il</b> permis de démocratiser l’animation ?</strong>
+                </a>
+                <p>Réflexion sur la culture participative et l’animation sur Internet <span>PDF, 20 pages, et <a href="memoire_animation_internet_annexes.pdf" target="_blank">annexes</a></span></p>
+            </article>
+            <article>
+                <a href="memoire_autopsie_d_un_meurtre.pdf" target="_blank">
+                    <img src="memoire_autopsie.jpg" loading="lazy" alt="Affiche du film Autopsie d’un meurtre">
+                    <strong>Comment se révèlent les ambiguïtés du système judiciaire américain ?</strong>
+                </a>
+                <p>Analyse du film Autopsie d’un meurtre, d’Otto Preminger <span>PDF, 24 pages</span></p>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <button class="adresse" type="button">alexandre.legal@<wbr><b>sainte-genevieve-paris6.org</b> <span aria-live="polite">Cliquer pour copier l’adresse</span></button>
+        <a class="cv" href="cv_alexandre_le_gal.pdf" target="_blank">Voir le CV <span>PDF, 1 page</span></a>
+    </section>
+
+    </main>
+
+    <!-- Le film ou le dessin en grand, quand on clique dessus -->
+    <dialog aria-label="Vue agrandie"><button type="button">Fermer</button><div></div></dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
